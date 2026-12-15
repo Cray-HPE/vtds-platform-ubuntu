@@ -54,9 +54,6 @@ addressed by virtual machine (libvirt domain) name as well as by
 UUID. The source is configured under `platform.modules` in the base
 configuration and can be changed with a configuration overlay.
 
-NOTE: that module's key in the base configuration is spelled
-`sushi-tools`. Use that spelling when overriding it in an overlay.
-
 ## Using the Platform Layer Implementation
 
 To use this Platform Layer Implementation, set the Platform Layer in

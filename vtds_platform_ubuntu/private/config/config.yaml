@@ -1,7 +1,7 @@
 #
 # MIT License
 #
-# (C) Copyright 2025 Hewlett Packard Enterprise Development LP
+# (C) Copyright 2025-2026 Hewlett Packard Enterprise Development LP
 #
 # Permission is hereby granted, free of charge, to any person obtaining a
 # copy of this software and associated documentation files (the "Software"),
@@ -170,12 +170,12 @@ platform:
     # In addition to installing linux packages, we need to be able to
     # install python modules that support functionality on the Virtual
     # Blades. This section shows how that would be set up with an example
-    # that installs a redfish BMC emulator (sushi-tools) on the Virtual
+    # that installs a redfish BMC emulator (sushy-tools) on the Virtual
     # Blades. It is left to the Application layer to set this up and run
     # it, and if you prefer not to install it, simply override 'delete'
     # and set it to 'true' and sushy-tools will no longer be installed.
     modules:
-      sushi-tools:
+      sushy-tools:
         # Install 'sushy-tools' from a public fork on github that supports
         # referencing VMs by name as well as by UUID. To do this, get it
         # from the github fork, not from pypi.
